@@ -1,0 +1,3 @@
+I took the count of correct, partial, and wrong answers. First, I calculated the basic score using the formula (3a + b - 2c). Then I checked if the score was below zero to reset it to 0. If the total number of questions they answered was more than 50, I took away 10 points. Finally, I used an if statement to see if they got 60 or more to decide if they passed or failed.
+TIME COMPLEXITY: O(1). Just simple arithmetic.
+SPACE COMPLEXITY: O(1).

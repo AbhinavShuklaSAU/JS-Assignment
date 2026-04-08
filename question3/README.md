@@ -1,0 +1,3 @@
+started a loop for X from 0 up to 10,000. For each X, I calculated N+X. To check if it was a palindrome, I converted the sum to a string and made a reversed version of it using a loop. If the original and the reversed strings matched and the sum was divisible by K, I found my answer and stopped the loop.
+TIME COMPLEXITY: O(X_max x D), where D is the number of digits in the sum. We are checking up to 10,001 numbers.
+SPACE COMPLEXITY: O(D) because I’m storing the number as a string to reverse it.

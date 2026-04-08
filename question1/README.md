@@ -1,0 +1,3 @@
+For this one, I ran a loop from $L$ to R. For every number, I first checked if it’s divisible by K. If it passed, I used a while loop to break the number down into digits. While doing that, I checked if any digit was $0$ and also kept adding them up. If there was no 0, I checked if the total sum was a prime number by trying to divide it by numbers up to its square root.
+TIME COMPLEXITY: O((R-L) x log10(R)). We go through the whole range once, and for each number, we check its digits.
+SPACE COMPLEXITY: O(1) because I'm just using a few variables to store counts and sums.

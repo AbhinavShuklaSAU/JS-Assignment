@@ -1,0 +1,3 @@
+I used a while loop that keeps going until my running total reaches N. Inside the loop, I keep track of a number m and check if it’s divisible by seed + 2. If it’s NOT divisible, I add it to my total sum. Once the sum hits or passes N, the loop stops and I show the values using an alert.
+TIME COMPLEXITY: Roughly O(sqrt(N)). The sum grows quadratically, so the loop doesn't have to run too many times.
+SPACE COMPLEXITY: O(1).

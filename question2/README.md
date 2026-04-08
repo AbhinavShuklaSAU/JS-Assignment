@@ -1,0 +1,3 @@
+I took the input N and the seed. I used a for loop to repeat the process exactly 3 times. Inside, I checked if the number was even or odd to decide whether to divide it or multiply it and then apply the seed. After the loop, I checked if the final number was between 100 and 999. I also pulled out the middle digit using some math (% 10 and Math.floor) to see if it matched the seed.
+TIME COMPLEXITY: O(1). The loop only runs 3 times regardless of how big the input is.
+SPACE COMPLEXITY: O(1).
